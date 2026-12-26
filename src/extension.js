@@ -73,7 +73,7 @@ class GeoTreeProvider {
         command: 'aiSeoGeoAuditor.generateLlmsStarter',
         title: 'Generate Starter llms.txt',
       }),
-      new GeoTreeItem('Fast-Track 48h Review + GEO Pack ($49)', 'Custom llms.txt & JSON-LD @graph', {
+      new GeoTreeItem('Fast-Track Directory Review ($49 once)', 'Priority editorial review, subject to approval', {
         command: 'aiSeoGeoAuditor.openSubmitFast49',
         title: 'Fast-Track 48h Review ($49)',
       }),
@@ -159,18 +159,7 @@ function createQuickFixProvider() {
       };
       liveAction.diagnostics = [first];
 
-      const fastTrackAction = new vscode.CodeAction(
-        'UseAITools.me: Fast-Track 48h Review + Custom llms.txt & JSON-LD Pack ($49)',
-        vscode.CodeActionKind.QuickFix,
-      );
-      fastTrackAction.command = {
-        command: 'aiSeoGeoAuditor.openSubmitFast49',
-        title: 'Open UseAITools.me Fast-Track ($49)',
-      };
-      fastTrackAction.diagnostics = [first];
-      fastTrackAction.isPreferred = true;
-
-      return [starterAction, liveAction, fastTrackAction];
+      return [starterAction, liveAction];
     },
   };
 }
@@ -276,8 +265,8 @@ function activate(context) {
               action: 'live',
             },
             {
-              label: '$(rocket) Fast-Track 48h Review + Custom llms.txt Pack ($49)',
-              description: 'Skip queue + custom llms.txt & Schema pack on UseAITools.me',
+              label: '$(rocket) Fast-Track Directory Review ($49 once)',
+              description: 'Priority editorial review, subject to approval',
               url: SUBMIT_FAST49_URL,
             },
             {
@@ -306,7 +295,7 @@ function activate(context) {
             }).trim(),
             '```',
             '',
-            `- Fast-Track Directory Review + Custom GEO Pack ($49): ${SUBMIT_FAST49_URL}`,
+            `- Fast-Track Directory Review ($49 once): ${SUBMIT_FAST49_URL}`,
           ].join('\n');
           const doc = await vscode.workspace.openTextDocument({ language: 'markdown', content: previewMd });
           await vscode.window.showTextDocument(doc, vscode.ViewColumn.Beside);
@@ -321,12 +310,12 @@ function activate(context) {
         const pick = await vscode.window.showInformationMessage(
           `Local GEO Score: ${audit.score}/100 (Grade ${audit.grade}). Grab your live UseAITools.me Verified GEO Badge!`,
           'Copy SVG Badge',
-          'Get Indexed in /llms-full.txt ($49 Fast-Track)',
+          'Directory review ($49 once)',
           'Dismiss',
         );
         if (pick === 'Copy SVG Badge') {
           vscode.commands.executeCommand('aiSeoGeoAuditor.copyBadgeSnippet');
-        } else if (pick === 'Get Indexed in /llms-full.txt ($49 Fast-Track)') {
+        } else if (pick === 'Directory review ($49 once)') {
           vscode.env.openExternal(vscode.Uri.parse(SUBMIT_FAST49_URL));
         }
       }
@@ -370,15 +359,13 @@ function activate(context) {
         const pick = await vscode.window.showInformationMessage(
           `Live AI Crawl Score for ${report.domain}: ${report.score}/100 (Grade ${report.grade}).`,
           'Copy Verified SVG Badge',
-          report.score < 80 ? 'Fast-Track Fix ($49)' : 'Join Weekly Leaderboard',
+          ...(report.score < 80 ? [] : ['Join Weekly Leaderboard']),
           'View Full Web Audit',
         );
         if (pick === 'Copy Verified SVG Badge') {
           const embed = await fetchBadgeEmbedSnippets({ domain: report.domain });
           await vscode.env.clipboard.writeText(embed.snippets.markdown);
           vscode.window.showInformationMessage(`Copied Markdown GEO badge for ${report.domain} to clipboard!`);
-        } else if (pick === 'Fast-Track Fix ($49)') {
-          vscode.env.openExternal(vscode.Uri.parse(SUBMIT_FAST49_URL));
         } else if (pick === 'Join Weekly Leaderboard') {
           vscode.env.openExternal(vscode.Uri.parse(LEADERBOARD_URL));
         } else if (pick === 'View Full Web Audit') {
@@ -455,8 +442,8 @@ function activate(context) {
     vscode.commands.registerCommand('aiSeoGeoAuditor.openSubmitFast49', async () => {
       const pick = await vscode.window.showQuickPick(
         [
-          { label: 'Fast-Track 48h Review + Custom llms.txt & JSON-LD Pack ($49)', description: 'Skip the 3-4 week queue & enter this week leaderboard', url: SUBMIT_FAST49_URL },
-          { label: 'Featured Launch Spotlight ($199 / 30d)', description: 'Homepage spotlight + #1 category slot + newsletter', url: SUBMIT_FEATURED199_URL },
+          { label: 'Fast-Track Directory Review ($49 once)', description: 'Review only. Approval is not guaranteed.', url: SUBMIT_FAST49_URL },
+          { label: 'Featured Launch Spotlight ($199 / 30d)', description: '30-day homepage spotlight and three relevant buyer guides', url: SUBMIT_FEATURED199_URL },
           { label: 'Enterprise GEO Sprint Audit ($1,500)', description: 'Full technical AI search visibility overhaul', url: ADVERTISE_SPRINT_URL },
         ],
         { placeHolder: 'UseAITools.me B2B AI Directory & GEO Launch Options' },

@@ -13,8 +13,8 @@ Audit your SaaS or AI product repository inside **Cursor, Windsurf, VS Code, or 
 | Tier | What You Get | Price | Action |
 |---|---|---|---|
 | **Free IDE & Live Audit** | Unlimited local `llms.txt` / `robots.txt` / `JSON-LD @graph` scoring + 10/day live `api.useaitools.me` crawl checks + dynamic SVG badge | `$0` | Included |
-| **Fast-Track 48h Review + GEO Pack** | 48h directory approval + custom `/llms.txt` & `JSON-LD @graph` starter pack + current week leaderboard entry | `$49` one-time | [Submit Fast-Track](https://useaitools.me/submit/?tier=fast49&utm_source=openvsx&utm_medium=readme&utm_campaign=exp011_geo_auditor) |
-| **Featured Launch Spotlight** | 30-day homepage spotlight + #1 category placement + newsletter feature + `/llms-full.txt` indexing | `$199 / 30d` | [Reserve Spotlight](https://useaitools.me/submit/?tier=featured199&utm_source=openvsx&utm_medium=readme&utm_campaign=exp011_geo_auditor) |
+| **Fast-Track Review** | Priority editorial review in 24-48 hours. If declined, the review fee is refunded. No search indexing guarantee. | `$49` one-time | [Submit Fast-Track](https://useaitools.me/submit/?tier=fast49&utm_source=openvsx&utm_medium=readme&utm_campaign=exp011_geo_auditor) |
+| **Featured Launch Spotlight** | Homepage spotlight for 30 days and placement in three relevant B2B buyer guides | `$199 / 30d` | [Reserve Spotlight](https://useaitools.me/submit/?tier=spot199&utm_source=openvsx&utm_medium=readme&utm_campaign=exp011_geo_auditor) |
 
 ## What It Audits (Calibrated 100-Point Scale)
 1. **`/llms.txt` Readiness (30 pts)**: Checks single `# H1`, `> summary`, `## Section` headers, `>=3` HTTPS Markdown links, and descriptive link context.
