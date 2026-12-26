@@ -12,7 +12,7 @@ const {
 } = require('./auditor');
 
 const ACTION_FAST49_URL = `${TRACK_A_ORIGIN}/submit/?tier=fast49&utm_source=github_action&utm_medium=ci_summary&utm_campaign=geo_auditor`;
-const ACTION_FEATURED199_URL = `${TRACK_A_ORIGIN}/submit/?tier=featured199&utm_source=github_action&utm_medium=ci_summary&utm_campaign=geo_auditor`;
+const ACTION_FEATURED199_URL = `${TRACK_A_ORIGIN}/submit/?tier=spot199&utm_source=github_action&utm_medium=ci_summary&utm_campaign=geo_auditor`;
 
 function buildJobSummaryMarkdown({ localAudit, liveAudit = null, domain = '', badgeEmbed }) {
   const c = localAudit.checks;
@@ -65,7 +65,7 @@ function buildJobSummaryMarkdown({ localAudit, liveAudit = null, domain = '', ba
     '```html',
     badgeEmbed.snippets.html,
     '```',
-    `- **Need 48h Indexing + Custom \`/llms.txt\` & \`JSON-LD @graph\`?** [Fast-Track Review ($49)](${ACTION_FAST49_URL}) | [Featured Launch Spotlight ($199/30d)](${ACTION_FEATURED199_URL})`,
+    `- **Optional directory submission (separate from audit results)** [Fast-Track Review ($49)](${ACTION_FAST49_URL}) | [Featured Launch Spotlight ($199/30d)](${ACTION_FEATURED199_URL})`,
     '',
   );
 

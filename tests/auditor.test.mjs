@@ -175,3 +175,23 @@ test('strict Track A compliance across package, action.yml, and source files', (
     }
   }
 });
+
+test('Directory links select the advertised submit tier and retain attribution', () => {
+  for (const [raw,tier,source] of [
+    [auditor.SUBMIT_FEATURED199_URL,'spot199','openvsx'],
+    [actionMod.ACTION_FEATURED199_URL,'spot199','github_action'],
+    [SUBMIT_FAST49_URL,'fast49','openvsx'],
+    [ACTION_FAST49_URL,'fast49','github_action'],
+  ]) {
+    const u = new URL(raw);
+    assert.equal(u.origin + u.pathname, 'https://useaitools.me/submit/');
+    assert.deepEqual(u.searchParams.getAll('tier'), [tier]);
+    assert.equal(u.searchParams.get('utm_source'), source);
+  }
+  const readme = fs.readFileSync(new URL('../README.md',import.meta.url),'utf8');
+  assert.match(readme,/submit\/\?tier=spot199&/);
+  for (const file of ['README.md','src/action.js','src/extension.js','package.json']) {
+    const text = fs.readFileSync(new URL('../'+file,import.meta.url),'utf8');
+    assert.doesNotMatch(text,/tier=featured199|Fast-Track Fix|Get Indexed in|48h Indexing|Custom GEO Pack|newsletter feature|fastTrackAction/i);
+  }
+});
