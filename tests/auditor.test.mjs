@@ -112,7 +112,7 @@ test('runLiveApiGeoAudit and fetchBadgeEmbedSnippets integrate api.useaitools.me
   assert.match(embed.snippets.html, /https:\/\/useaitools\.me\/audit\/\?d=acme\.ai/);
   assert.equal(
     SUBMIT_FAST49_URL,
-    'https://useaitools.me/submit/?tier=fast49&utm_source=openvsx&utm_medium=ide_ext&utm_campaign=geo_auditor',
+    'https://useaitools.me/submit/?utm_content=fast49&utm_source=openvsx&utm_medium=ide_ext&utm_campaign=geo_auditor',
   );
 });
 
@@ -137,10 +137,10 @@ test('GitHub Action runner writes Job Summary, outputs, badge URL, and Track A f
     const summary = fs.readFileSync(summaryPath, 'utf8');
     const outputs = fs.readFileSync(outputPath, 'utf8');
     assert.match(summary, /https:\/\/api\.useaitools\.me\/v1\/badge\/geo\/acme\.ai\.svg/);
-    assert.match(summary, /https:\/\/useaitools\.me\/submit\/\?tier=fast49&utm_source=github_action/);
+    assert.match(summary, /https:\/\/useaitools\.me\/submit\/\?utm_content=fast49&utm_source=github_action/);
     assert.match(outputs, /score=\d+/);
     assert.match(outputs, /badge_url=https:\/\/api\.useaitools\.me\/v1\/badge\/geo\/acme\.ai\.svg/);
-    assert.equal(ACTION_FAST49_URL, 'https://useaitools.me/submit/?tier=fast49&utm_source=github_action&utm_medium=ci_summary&utm_campaign=geo_auditor');
+    assert.equal(ACTION_FAST49_URL, 'https://useaitools.me/submit/?utm_content=fast49&utm_source=github_action&utm_medium=ci_summary&utm_campaign=geo_auditor');
   } finally {
     fs.rmSync(tmpDir, { recursive: true, force: true });
   }
