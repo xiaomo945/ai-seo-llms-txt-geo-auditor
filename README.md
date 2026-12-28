@@ -10,11 +10,13 @@
 
 Audit your SaaS or AI product repository inside **Cursor, Windsurf, VS Code, or VSCodium** for ChatGPT, Perplexity, and Claude search visibility, generate an AI-ready `/llms.txt`, and grab your live **UseAITools.me Verified GEO SVG Badge** in one click.
 
+The directory form starts on **Free**. Select a paid option only if you want promotion. Paid review does not change your audit score or guarantee search visibility.
+
 | Tier | What You Get | Price | Action |
 |---|---|---|---|
 | **Free IDE & Live Audit** | Unlimited local `llms.txt` / `robots.txt` / `JSON-LD @graph` scoring + 10/day live `api.useaitools.me` crawl checks + dynamic SVG badge | `$0` | Included |
-| **Fast-Track Review** | Priority editorial review in 24–48 hours. Approval is not guaranteed. | `$49` one-time | [Choose Fast-Track on the form](https://useaitools.me/submit/?utm_source=openvsx&utm_medium=readme&utm_campaign=exp011_geo_auditor&utm_content=fast49) |
-| **Same-Day Spotlight Launch** | 30-day spotlight. Check the submission page for launch terms and current placement details. | `$199 / 30d` | [Choose Spotlight on the form](https://useaitools.me/submit/?utm_source=openvsx&utm_medium=readme&utm_campaign=exp011_geo_auditor&utm_content=spot199) |
+| **Fast-Track Review** | Priority editorial review in 24–48 hours. Approval is not guaranteed. | `$49` one-time | [Choose Fast-Track on the form](https://useaitools.me/submit/?utm_source=geo_auditor&utm_medium=readme&utm_campaign=exp011_geo_auditor&utm_content=fast49#subBriefBuilder) |
+| **Same-Day Spotlight Launch** | 30-day spotlight. Check the submission page for launch terms and current placement details. | `$199 / 30d` | [Choose Spotlight on the form](https://useaitools.me/submit/?utm_source=geo_auditor&utm_medium=readme&utm_campaign=exp011_geo_auditor&utm_content=spot199#subBriefBuilder) |
 
 ## What It Audits (Calibrated 100-Point Scale)
 1. **`/llms.txt` Readiness (30 pts)**: Checks single `# H1`, `> summary`, `## Section` headers, `>=3` HTTPS Markdown links, and descriptive link context.

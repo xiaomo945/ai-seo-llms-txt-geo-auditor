@@ -31,6 +31,8 @@ test('IDE, documentation and CI preserve the two distinct submission intents', (
       assert.equal(url.searchParams.get('utm_content'), intent);
       assert.equal(url.searchParams.get('utm_medium'), medium);
       assert.equal(url.searchParams.has('tier'), false);
+      assert.equal(url.hash, '#subBriefBuilder');
+      assert.equal(url.searchParams.get('utm_source'), medium === 'ci_summary' ? 'github_action' : 'geo_auditor');
     }
   }
 });

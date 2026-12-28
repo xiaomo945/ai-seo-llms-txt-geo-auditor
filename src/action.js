@@ -11,8 +11,8 @@ const {
   scanDirectoryForGeoFiles,
 } = require('./auditor');
 
-const ACTION_FAST49_URL = `${TRACK_A_ORIGIN}/submit/?utm_content=fast49&utm_source=github_action&utm_medium=ci_summary&utm_campaign=geo_auditor`;
-const ACTION_FEATURED199_URL = `${TRACK_A_ORIGIN}/submit/?utm_content=spot199&utm_source=github_action&utm_medium=ci_summary&utm_campaign=geo_auditor`;
+const ACTION_FAST49_URL = `${TRACK_A_ORIGIN}/submit/?utm_content=fast49&utm_source=github_action&utm_medium=ci_summary&utm_campaign=geo_auditor#subBriefBuilder`;
+const ACTION_FEATURED199_URL = `${TRACK_A_ORIGIN}/submit/?utm_content=spot199&utm_source=github_action&utm_medium=ci_summary&utm_campaign=geo_auditor#subBriefBuilder`;
 
 function buildJobSummaryMarkdown({ localAudit, liveAudit = null, domain = '', badgeEmbed }) {
   const c = localAudit.checks;

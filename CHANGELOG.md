@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.5 - Unreleased
+- Keep paid directory placements out of Quick Fix and score notifications.
+- Clarify review terms and link directly to the plan picker. The free option remains selected until you choose otherwise.
+
 ## 1.0.4 - 2026-12-26
 - Added lazy `onLanguage` triggers (`plaintext`, `html`, `markdown`, `typescriptreact`, `javascriptreact`), standalone active-file directory fallback on `onDidOpenTextDocument` / `onDidChangeActiveTextEditor`, and a StatusBar interactive QuickPick with local Markdown remediation & starter `llms.txt` preview (zero load popups).
 

@@ -2,7 +2,7 @@
   "name": "ai-seo-llms-txt-geo-auditor",
   "displayName": "AI SEO, llms.txt & GEO Auditor (UseAITools)",
   "description": "Free IDE auditor for llms.txt, llms-full.txt, JSON-LD @graph & AI crawler robots.txt rules, with live UseAITools.me GEO verification badges.",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "publisher": "flyinghippo",
   "license": "MIT",
   "repository": {

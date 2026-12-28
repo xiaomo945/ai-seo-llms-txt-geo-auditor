@@ -5,8 +5,8 @@ const path = require('node:path');
 
 const TRACK_A_ORIGIN = 'https://useaitools.me';
 const API_ORIGIN = 'https://api.useaitools.me';
-const SUBMIT_FAST49_URL = `${TRACK_A_ORIGIN}/submit/?utm_content=fast49&utm_source=openvsx&utm_medium=ide_ext&utm_campaign=geo_auditor`;
-const SUBMIT_FEATURED199_URL = `${TRACK_A_ORIGIN}/submit/?utm_content=spot199&utm_source=openvsx&utm_medium=ide_ext&utm_campaign=geo_auditor`;
+const SUBMIT_FAST49_URL = `${TRACK_A_ORIGIN}/submit/?utm_content=fast49&utm_source=geo_auditor&utm_medium=ide_ext&utm_campaign=geo_auditor#subBriefBuilder`;
+const SUBMIT_FEATURED199_URL = `${TRACK_A_ORIGIN}/submit/?utm_content=spot199&utm_source=geo_auditor&utm_medium=ide_ext&utm_campaign=geo_auditor#subBriefBuilder`;
 const ADVERTISE_SPRINT_URL = `${TRACK_A_ORIGIN}/advertise/?utm_source=openvsx&utm_medium=ide_ext&utm_campaign=geo_auditor`;
 const BADGES_HUB_URL = `${TRACK_A_ORIGIN}/badges/`;
 const LEADERBOARD_URL = `${TRACK_A_ORIGIN}/leaderboard/`;
